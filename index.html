@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>锋合 FENGHE｜电动车改装配件 · 减震器 / 车把 / 座椅</title>
+<meta name="description" content="锋合 FENGHE 专注电动踏板车、电动自行车改装与替换配件：倒置前叉减震、氮气后减震、CNC 车把、加厚座垫、脚踏与改装套件。E-scooter suspension, handlebar and seat manufacturer." />
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Barlow+Condensed:wght@500;600;700&display=swap" />
+<style>
+  /* ===== 设计变量 ===== */
+  :root{
+    --ink:#0A0B0D;
+    --ink-2:#101216;
+    --line:rgba(255,255,255,.10);
+    --line-soft:rgba(255,255,255,.06);
+    --text:#ECEDEF;
+    --muted:#9598A0;
+    --orange:#FF6A1A;
+    --orange-soft:rgba(255,106,26,.14);
+    --max:1320px;
+    --font:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+    --font-num:"Barlow Condensed","Noto Sans SC",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--ink);color:var(--text);font-family:var(--font);
+    font-weight:400;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  ::selection{background:var(--orange);color:#fff}
+
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 28px}
+  .eyebrow{
+    display:flex;align-items:center;gap:12px;font-family:var(--font-num);
+    font-size:13px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--orange);font-weight:600;
+  }
+  .eyebrow span.num{color:var(--muted)}
+  .eyebrow::after{content:"";flex:1;height:1px;background:var(--line)}
+
+  /* ===== 导航 ===== */
+  header.nav{
+    position:sticky;top:0;z-index:100;background:rgba(10,11,13,.72);
+    backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line-soft);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .logo{display:flex;align-items:baseline;gap:10px}
+  .logo .mark{font-family:var(--font-num);font-size:25px;font-weight:700;letter-spacing:.05em;line-height:1}
+  .logo .mark b{color:var(--orange)}
+  .logo .cn{font-size:13px;letter-spacing:.34em;color:var(--muted)}
+  .nav-links{display:flex;gap:34px;align-items:center}
+  .nav-links a{position:relative;font-size:14px;color:#C9CBD1;padding:6px 0;transition:color .25s}
+  .nav-links a::after{
+    content:"";position:absolute;left:0;bottom:0;width:0;height:1px;
+    background:var(--orange);transition:width .3s ease;
+  }
+  .nav-links a:hover{color:#fff}
+  .nav-links a:hover::after{width:100%}
+  .nav-right{display:flex;align-items:center;gap:12px}
+  .lang{
+    display:flex;border:1px solid var(--line);overflow:hidden;
+  }
+  .lang button{
+    padding:7px 12px;font-size:11.5px;letter-spacing:.1em;color:#8E9098;transition:.22s;
+    font-family:var(--font-num);
+  }
+  .lang button.on{background:#fff;color:#0A0B0D;font-weight:600}
+  .nav-cta{
+    display:flex;align-items:center;gap:10px;padding:11px 22px;
+    border:1px solid var(--orange);color:#fff;font-size:13px;letter-spacing:.1em;
+    background:var(--orange-soft);transition:background .25s,color .25s;white-space:nowrap;
+  }
+  .nav-cta:hover{background:var(--orange);color:#0A0B0D}
+  .burger{display:none;width:40px;height:40px;position:relative}
+  .burger i{position:absolute;left:9px;width:22px;height:1.5px;background:#fff;transition:.3s}
+  .burger i:nth-child(1){top:14px}
+  .burger i:nth-child(2){top:20px}
+  .burger i:nth-child(3){top:26px}
+
+  /* ===== 首屏 ===== */
+  .hero{position:relative;min-height:min(92vh,900px);display:flex;align-items:flex-end;overflow:hidden}
+  .hero-bg{position:absolute;inset:0}
+  .hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center 55%;filter:contrast(1.06) brightness(.82)}
+  .hero-bg::after{
+    content:"";position:absolute;inset:0;
+    background:
+      linear-gradient(90deg,rgba(10,11,13,.94) 0%,rgba(10,11,13,.72) 42%,rgba(10,11,13,.28) 75%,rgba(10,11,13,.55) 100%),
+      linear-gradient(180deg,rgba(10,11,13,.55) 0%,transparent 30%,rgba(10,11,13,.92) 100%);
+  }
+  .hero-inner{position:relative;z-index:2;width:100%;padding:150px 0 60px}
+  .hero-tag{
+    display:inline-flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.24em;
+    color:#D6D8DE;border:1px solid var(--line);padding:8px 16px;margin-bottom:30px;
+    background:rgba(255,255,255,.03);
+  }
+  .hero-tag i{width:6px;height:6px;background:var(--orange);display:block}
+  h1.hero-title{
+    font-size:clamp(38px,6.2vw,86px);line-height:1.05;font-weight:900;letter-spacing:-.02em;max-width:15em;
+  }
+  h1.hero-title em{
+    font-style:normal;
+    background:linear-gradient(100deg,#FF8A45,#FF6A1A 60%,#D24A00);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero-sub{margin-top:26px;max-width:38em;font-size:clamp(14px,1.15vw,17px);color:#B6B8BF;font-weight:300;line-height:1.9}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:42px}
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;padding:16px 34px;
+    font-size:13px;letter-spacing:.12em;border:1px solid transparent;transition:.28s;
+  }
+  .btn-primary{background:var(--orange);color:#0A0B0D;font-weight:700}
+  .btn-primary:hover{background:#FF8340;transform:translateY(-2px)}
+  .btn-ghost{border-color:rgba(255,255,255,.24);color:#fff}
+  .btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+  .hero-facts{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:70px;
+    border-top:1px solid var(--line);
+  }
+  .hero-facts div{padding:22px 26px 0 0}
+  .hero-facts .k{font-family:var(--font-num);font-size:clamp(28px,3.2vw,44px);font-weight:600;line-height:1}
+  .hero-facts .k small{font-size:.45em;font-weight:500;color:var(--muted);margin-left:4px}
+  .hero-facts .v{font-size:12px;color:var(--muted);letter-spacing:.1em;margin-top:10px}
+
+  /* ===== 滚动条幅 ===== */
+  .marquee{border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);overflow:hidden;background:var(--ink-2)}
+  .marquee-track{display:flex;width:max-content;animation:scrollx 34s linear infinite}
+  .marquee-track span{
+    font-family:var(--font-num);font-size:14px;letter-spacing:.26em;
+    color:#6E7178;padding:16px 30px;white-space:nowrap;
+  }
+  .marquee-track span b{color:var(--orange)}
+  @keyframes scrollx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ===== 区块 ===== */
+  section{position:relative}
+  .sec{padding:118px 0}
+  .sec-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:26px;margin-bottom:56px}
+  .sec-head .left{max-width:660px}
+  h2.sec-title{font-size:clamp(27px,3.4vw,44px);font-weight:800;letter-spacing:-.015em;line-height:1.22;margin-top:18px}
+  h2.sec-title em{font-style:normal;color:var(--orange)}
+  .sec-head p.desc{color:var(--muted);font-size:14.5px;max-width:370px;font-weight:300}
+
+  /* ===== 品类 ===== */
+  .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  .cat{
+    position:relative;overflow:hidden;background:var(--ink-2);border:1px solid var(--line-soft);
+    min-height:380px;display:flex;flex-direction:column;justify-content:flex-end;
+    padding:26px;transition:border-color .35s;
+  }
+  .cat img{
+    position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.55;
+    transition:transform .8s cubic-bezier(.2,.7,.3,1),opacity .5s;
+  }
+  .cat::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,11,13,.15) 30%,rgba(10,11,13,.92) 100%)}
+  .cat:hover{border-color:rgba(255,106,26,.55)}
+  .cat:hover img{transform:scale(1.07);opacity:.75}
+  .cat .c-body{position:relative;z-index:2}
+  .cat .c-idx{font-family:var(--font-num);font-size:12px;letter-spacing:.2em;color:var(--orange);margin-bottom:10px;display:block}
+  .cat h3{font-size:22px;font-weight:700;letter-spacing:.02em}
+  .cat .c-en{font-family:var(--font-num);font-size:12px;letter-spacing:.22em;color:var(--muted);text-transform:uppercase;margin-top:6px;display:block}
+  .cat p{font-size:13px;color:#A9ABB2;margin-top:14px;font-weight:300;line-height:1.75}
+  .cat .c-arrow{
+    position:absolute;right:24px;bottom:26px;z-index:2;width:34px;height:34px;
+    border:1px solid var(--line);display:grid;place-items:center;transition:.3s;
+  }
+  .cat:hover .c-arrow{background:var(--orange);border-color:var(--orange);color:#0A0B0D}
+
+  /* ===== 产品 ===== */
+  .filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:34px}
+  .filters button{
+    padding:10px 20px;font-size:13px;letter-spacing:.06em;border:1px solid var(--line);
+    color:#A9ABB2;transition:.25s;
+  }
+  .filters button:hover{color:#fff;border-color:rgba(255,255,255,.3)}
+  .filters button.active{background:var(--orange);border-color:var(--orange);color:#0A0B0D;font-weight:700}
+  .grid-products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .prod{background:var(--ink-2);border:1px solid var(--line-soft);display:flex;flex-direction:column;transition:border-color .3s,transform .3s}
+  .prod:hover{border-color:rgba(255,106,26,.4);transform:translateY(-4px)}
+  .prod .p-img{position:relative;aspect-ratio:1/1;overflow:hidden;background:#0D0F12}
+  .prod .p-img img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.3,1)}
+  .prod:hover .p-img img{transform:scale(1.05)}
+  .prod .p-badge{
+    position:absolute;top:14px;left:14px;font-size:11px;letter-spacing:.12em;
+    padding:5px 10px;background:rgba(10,11,13,.8);border:1px solid var(--line);color:#D6D8DE;
+  }
+  .prod .p-badge.hot{background:var(--orange);border-color:var(--orange);color:#0A0B0D;font-weight:700}
+  .prod .p-body{padding:22px;display:flex;flex-direction:column;flex:1}
+  .prod .p-model{font-family:var(--font-num);font-size:12px;letter-spacing:.2em;color:var(--orange)}
+  .prod h3{font-size:18px;font-weight:700;margin-top:8px;letter-spacing:.01em}
+  .prod ul{list-style:none;margin:14px 0 0;display:flex;flex-direction:column;gap:8px}
+  .prod ul li{font-size:12.5px;color:#9EA1A8;display:flex;gap:8px;font-weight:300;line-height:1.6}
+  .prod ul li::before{content:"";width:4px;height:4px;background:var(--orange);margin-top:8px;flex:0 0 auto}
+  .prod .p-bottom{
+    margin-top:auto;padding-top:20px;display:flex;align-items:flex-end;justify-content:space-between;
+    border-top:1px solid var(--line-soft);margin-top:20px;gap:10px;
+  }
+  .prod .price{font-family:var(--font-num);font-size:26px;font-weight:600;line-height:1;white-space:nowrap}
+  .prod .price small{font-size:12px;font-family:var(--font);color:var(--muted);font-weight:400;margin-left:5px}
+  .prod .ask{font-size:12px;letter-spacing:.08em;color:var(--orange);border-bottom:1px solid rgba(255,106,26,.5);padding-bottom:2px;white-space:nowrap}
+
+  /* ===== 参数表 ===== */
+  .table-wrap{overflow-x:auto;border:1px solid var(--line-soft);background:var(--ink-2)}
+  table{width:100%;border-collapse:collapse;min-width:780px}
+  thead th{
+    text-align:left;font-size:12px;letter-spacing:.14em;color:var(--muted);font-weight:500;
+    padding:18px 22px;border-bottom:1px solid var(--line);background:rgba(255,255,255,.02);
+  }
+  tbody td{padding:20px 22px;font-size:14px;border-bottom:1px solid var(--line-soft);color:#C8CAD0;font-weight:300}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:hover{background:rgba(255,106,26,.05)}
+  tbody td b{color:#fff;font-weight:500}
+  tbody td .mono{font-family:var(--font-num);letter-spacing:.06em;font-size:15px}
+
+  /* ===== 工艺 ===== */
+  .craft{background:var(--ink-2);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
+  .craft-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:70px;align-items:center}
+  .craft-img{position:relative;overflow:hidden;border:1px solid var(--line-soft)}
+  .craft-img img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;filter:saturate(.95)}
+  .pills{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line-soft);margin-top:34px}
+  .pills div{background:var(--ink);padding:24px 22px}
+  .pills .pk{font-family:var(--font-num);font-size:30px;font-weight:600;line-height:1}
+  .pills .pk small{font-size:14px;color:var(--muted);margin-left:3px}
+  .pills .pv{font-size:12.5px;color:var(--muted);margin-top:8px;letter-spacing:.04em}
+  .layer{display:flex;flex-direction:column;gap:26px;margin-top:30px}
+  .layer .row{display:flex;gap:20px;padding-bottom:24px;border-bottom:1px solid var(--line-soft)}
+  .layer .row:last-child{border-bottom:none;padding-bottom:0}
+  .layer .no{font-family:var(--font-num);font-size:13px;color:var(--orange);letter-spacing:.14em;padding-top:3px;flex:0 0 34px}
+  .layer h4{font-size:16px;font-weight:700;margin-bottom:6px}
+  .layer p{font-size:13.5px;color:#9EA1A8;font-weight:300;line-height:1.8}
+
+  /* ===== 场景 ===== */
+  .scene{position:relative;min-height:560px;display:flex;align-items:center;overflow:hidden}
+  .scene img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55) contrast(1.05)}
+  .scene::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,11,13,.92),rgba(10,11,13,.35) 60%,rgba(10,11,13,.7))}
+  .scene .wrap{position:relative;z-index:2}
+  .scene .quote{max-width:580px}
+  .scene h2{font-size:clamp(25px,3.2vw,40px);font-weight:800;line-height:1.28;letter-spacing:-.01em}
+  .scene p{margin-top:22px;color:#B0B2B9;font-size:14.5px;font-weight:300;line-height:1.95;max-width:34em}
+
+  /* ===== 关于 ===== */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}
+  .about-grid p{color:#A9ABB2;font-size:14.5px;font-weight:300;line-height:1.95;margin-bottom:20px}
+  .about-grid p strong{color:#fff;font-weight:500}
+  .num-row{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line-soft)}
+  .num-row div{background:var(--ink);padding:28px 24px}
+  .num-row .k{font-family:var(--font-num);font-size:40px;font-weight:600;line-height:1;color:#fff}
+  .num-row .k i{font-style:normal;color:var(--orange)}
+  .num-row .v{font-size:12px;color:var(--muted);margin-top:10px;letter-spacing:.08em}
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px}
+  .chips span{font-size:12.5px;padding:7px 14px;border:1px solid var(--line);color:#C8CAD0}
+  .about-box{margin-top:34px;border:1px solid var(--line-soft);padding:26px}
+  .about-box .lb{font-size:12px;letter-spacing:.16em;color:var(--muted)}
+
+  /* ===== FAQ ===== */
+  .faq{border-top:1px solid var(--line-soft)}
+  details{border-bottom:1px solid var(--line-soft);padding:24px 0}
+  details summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:24px;font-size:16px;font-weight:500;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-family:var(--font-num);font-size:22px;color:var(--orange);flex:0 0 auto}
+  details[open] summary::after{content:"–"}
+  details p{color:#9EA1A8;font-size:13.5px;font-weight:300;line-height:1.9;margin-top:14px;max-width:76em}
+
+  /* ===== 联系 ===== */
+  .contact{background:var(--ink-2);border-top:1px solid var(--line-soft)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:11.5px;letter-spacing:.14em;color:var(--muted);margin-bottom:8px}
+  input,textarea,select{
+    width:100%;background:#0A0B0D;border:1px solid var(--line);color:#fff;
+    padding:14px 16px;font-size:14px;font-family:inherit;font-weight:300;
+    outline:none;transition:border-color .25s;border-radius:0;
+  }
+  input:focus,textarea:focus,select:focus{border-color:var(--orange)}
+  textarea{resize:vertical;min-height:108px}
+  .form-note{font-size:12px;color:#6F727A;margin-top:14px;font-weight:300}
+  .c-list{display:flex;flex-direction:column;margin-top:30px;border-top:1px solid var(--line-soft)}
+  .c-list .item{padding:22px 0;display:flex;gap:24px;align-items:baseline;border-bottom:1px solid var(--line-soft)}
+  .c-list .lb{font-size:11.5px;letter-spacing:.16em;color:var(--muted);flex:0 0 96px}
+  .c-list .vl{font-size:15px;color:#E6E7EA}
+  .c-list .vl small{display:block;font-size:12px;color:#7E818A;font-weight:300;margin-top:4px}
+
+  /* ===== 页脚 ===== */
+  footer{border-top:1px solid var(--line-soft);padding:64px 0 34px;background:var(--ink)}
+  .f-top{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:40px;padding-bottom:50px;border-bottom:1px solid var(--line-soft)}
+  .f-top h5{font-size:12px;letter-spacing:.18em;color:var(--muted);font-weight:500;margin-bottom:18px}
+  .f-top ul{list-style:none;display:flex;flex-direction:column;gap:11px}
+  .f-top ul li{font-size:13.5px;color:#A9ABB2;font-weight:300}
+  .f-top ul li a:hover{color:var(--orange)}
+  .f-brand p{font-size:13px;color:#7E818A;margin-top:16px;max-width:25em;font-weight:300;line-height:1.85}
+  .f-bottom{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;padding-top:26px}
+  .f-bottom span{font-size:12px;color:#63666E}
+
+  /* ===== 动效 & 提示 ===== */
+  .reveal{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.3,1)}
+  .reveal.in{opacity:1;transform:none}
+  .toast{
+    position:fixed;left:50%;bottom:38px;transform:translate(-50%,20px);
+    background:var(--orange);color:#0A0B0D;font-size:13px;font-weight:700;
+    padding:14px 26px;opacity:0;pointer-events:none;transition:.35s;z-index:200;letter-spacing:.03em;
+    text-align:center;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ===== 响应式 ===== */
+  @media (max-width:1080px){
+    .cats{grid-template-columns:repeat(2,1fr)}
+    .grid-products{grid-template-columns:repeat(2,1fr)}
+    .craft-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:44px}
+    .hero-facts{grid-template-columns:repeat(2,1fr);gap:0}
+    .nav-links{gap:22px}
+  }
+  @media (max-width:880px){
+    .nav-links{display:none}
+    .burger{display:block}
+    header.nav.open .nav-links{
+      display:flex;flex-direction:column;align-items:flex-start;gap:0;
+      position:absolute;left:0;right:0;top:72px;background:rgba(10,11,13,.98);
+      border-bottom:1px solid var(--line);padding:10px 20px 22px;
+    }
+    header.nav.open .nav-links a{width:100%;padding:14px 0;border-bottom:1px solid var(--line-soft);font-size:15px}
+  }
+  @media (max-width:760px){
+    .wrap{padding:0 20px}
+    .nav-cta{padding:9px 14px;font-size:12px}
+    .lang button{padding:6px 9px;font-size:11px}
+    .sec{padding:76px 0}
+    .hero{min-height:auto}
+    .hero-inner{padding:120px 0 46px}
+    .hero-actions{gap:10px}
+    .btn{padding:14px 24px;font-size:12px}
+    .cats{grid-template-columns:1fr}
+    .cat{min-height:300px}
+    .grid-products{grid-template-columns:1fr}
+    .form-row{grid-template-columns:1fr}
+    .f-top{grid-template-columns:1fr 1fr;gap:32px}
+    .num-row{grid-template-columns:1fr}
+    .pills{grid-template-columns:1fr}
+    .c-list .item{flex-direction:column;gap:6px}
+    .logo .cn{display:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== 导航 ===== -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top">
+      <span class="mark">FENG<b>H</b>E</span>
+      <span class="cn" id="brandCn">锋合</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#products" data-i18n="nav.products">产品中心</a>
+      <a href="#spec" data-i18n="nav.spec">技术参数</a>
+      <a href="#craft" data-i18n="nav.craft">制造工艺</a>
+      <a href="#about" data-i18n="nav.about">关于我们</a>
+      <a href="#contact" data-i18n="nav.contact">联系与批发</a>
+    </nav>
+    <div class="nav-right">
+      <div class="lang">
+        <button data-lang="zh" class="on">中文</button>
+        <button data-lang="en">EN</button>
+      </div>
+      <a class="nav-cta" href="#contact" data-i18n="nav.cta">获取报价</a>
+      <button class="burger" id="burger" aria-label="menu"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 首屏 ===== -->
+<section class="hero" id="top">
+  <div class="hero-bg">
+    <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/PUHsbgb0woCJWWxBibLc1qyynVg" alt="FENGHE e-scooter parts" />
+  </div>
+  <div class="wrap hero-inner">
+    <span class="hero-tag"><i></i><span data-i18n="hero.tag">电动车改装与替换配件 · 2012 年至今</span></span>
+    <h1 class="hero-title" data-i18n-html="hero.title">换一套<em>筋骨</em><br />城市路况也算不了什么</h1>
+    <p class="hero-sub" data-i18n="hero.sub">
+      倒置前叉减震、氮气后减震、CNC 铝合金车把、加厚防水座垫——锋合为电动踏板车与电动自行车提供
+      从减震到底座的全套改装方案，实车验证、原位安装、48 小时发货。
+    </p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#products" data-i18n="hero.btn1">浏览产品系列</a>
+      <a class="btn btn-ghost" href="#contact" data-i18n="hero.btn2">批发 / 代理咨询</a>
+    </div>
+    <div class="hero-facts">
+      <div><div class="k">13<small data-i18n="unit.years">年</small></div><div class="v" data-i18n="fact.1">专注配件制造</div></div>
+      <div><div class="k">120<small data-i18n="unit.kpa">万套 / 年</small></div><div class="v" data-i18n="fact.2">自有产线产能</div></div>
+      <div><div class="k">3600<small>+</small></div><div class="v" data-i18n="fact.3">合作门店与维修站</div></div>
+      <div><div class="k">26<small data-i18n="unit.countries">国</small></div><div class="v" data-i18n="fact.4">出口国家与地区</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 滚动条幅 ===== -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>SHOCK ABSORBER <b>/</b> 减震器</span>
+    <span>HANDLEBAR <b>/</b> 车把</span>
+    <span>SEAT <b>/</b> 座垫</span>
+    <span>FOOTPEG <b>/</b> 脚踏</span>
+    <span>CNC MACHINING <b>/</b> 精加工</span>
+    <span>ANODIZED <b>/</b> 阳极氧化</span>
+    <span>SHOCK ABSORBER <b>/</b> 减震器</span>
+    <span>HANDLEBAR <b>/</b> 车把</span>
+    <span>SEAT <b>/</b> 座垫</span>
+    <span>FOOTPEG <b>/</b> 脚踏</span>
+    <span>CNC MACHINING <b>/</b> 精加工</span>
+    <span>ANODIZED <b>/</b> 阳极氧化</span>
+  </div>
+</div>
+
+<!-- ===== 品类 ===== -->
+<section class="sec" id="cats">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="left">
+        <div class="eyebrow"><span class="num">01</span>Product Category</div>
+        <h2 class="sec-title" data-i18n-html="cats.title">四大品类，<em>覆盖整车改装</em></h2>
+      </div>
+      <p class="desc" data-i18n="cats.desc">从支撑、操控、坐感到外观件，一套体系化配件解决整车升级，避免混搭带来的干涉与异响。</p>
+    </div>
+    <div class="cats">
+      <a class="cat reveal" href="#products">
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WvVoblaKDobxeyxt63PcYYbinmb" alt="shock absorber" />
+        <div class="c-body">
+          <span class="c-idx">01 / SUSPENSION</span>
+          <h3 data-i18n="cat1.h">减震器</h3><span class="c-en">Shock Absorber</span>
+          <p data-i18n="cat1.p">倒置前叉、氮气后减震、通用液压后减震，预载与阻尼可调。</p>
+        </div>
+        <span class="c-arrow">→</span>
+      </a>
+      <a class="cat reveal" href="#products">
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Kn5fb39hfoXS3JxUPUWcozkOnFg" alt="handlebar" />
+        <div class="c-body">
+          <span class="c-idx">02 / HANDLEBAR</span>
+          <h3 data-i18n="cat2.h">车把</h3><span class="c-en">Handlebar</span>
+          <p data-i18n="cat2.p">7075 铝合金一体成型，22.2 / 25.4mm 通用口径，多角度可选。</p>
+        </div>
+        <span class="c-arrow">→</span>
+      </a>
+      <a class="cat reveal" href="#products">
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TXtSbs66PoCJWqxRw8TcHEWPnlc" alt="seat" />
+        <div class="c-body">
+          <span class="c-idx">03 / SEAT</span>
+          <h3 data-i18n="cat3.h">座垫</h3><span class="c-en">Seat</span>
+          <p data-i18n="cat3.p">60mm 高回弹海绵，PU 防水皮革，单座与双人款全尺寸覆盖。</p>
+        </div>
+        <span class="c-arrow">→</span>
+      </a>
+      <a class="cat reveal" href="#products">
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NDyebAFR5oKHjKxNLi3cJ50cnVg" alt="accessories" />
+        <div class="c-body">
+          <span class="c-idx">04 / PARTS</span>
+          <h3 data-i18n="cat4.h">改装件</h3><span class="c-en">Accessories</span>
+          <p data-i18n="cat4.p">脚踏、大灯、后视镜、碟刹片，原位孔位免改车架。</p>
+        </div>
+        <span class="c-arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 产品 ===== -->
+<section class="sec" id="products" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="left">
+        <div class="eyebrow"><span class="num">02</span>Best Sellers</div>
+        <h2 class="sec-title" data-i18n-html="prod.title">主力型号，<em>现货直发</em></h2>
+      </div>
+      <p class="desc" data-i18n="prod.desc">全部型号均提供参数表、安装说明与实车适配确认，支持门店批量采购与 OEM 定制。</p>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="active" data-f="all" data-i18n="f.all">全部</button>
+      <button data-f="susp" data-i18n="f.susp">减震器</button>
+      <button data-f="bar" data-i18n="f.bar">车把</button>
+      <button data-f="seat" data-i18n="f.seat">座垫</button>
+      <button data-f="part" data-i18n="f.part">改装件</button>
+    </div>
+
+    <div class="grid-products" id="grid"></div>
+  </div>
+</section>
+
+<!-- ===== 参数表 ===== -->
+<section class="sec" id="spec" style="padding-top:30px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="left">
+        <div class="eyebrow"><span class="num">03</span>Specification</div>
+        <h2 class="sec-title" data-i18n-html="spec.title">减震系列<em>技术参数</em></h2>
+      </div>
+      <p class="desc" data-i18n="spec.desc">下单前请核对原车减震孔距与管径，不确定可提供车型年份由客服代为匹配。</p>
+    </div>
+    <div class="table-wrap reveal">
+      <table>
+        <thead>
+          <tr>
+            <th data-i18n="th.model">型号</th>
+            <th data-i18n="th.type">类型</th>
+            <th data-i18n="th.size">孔距 / 管径</th>
+            <th data-i18n="th.travel">有效行程</th>
+            <th data-i18n="th.adj">调节方式</th>
+            <th data-i18n="th.price">建议零售价</th>
+          </tr>
+        </thead>
+        <tbody id="specBody"></tbody>
+      </table>
+    </div>
+    <p class="form-note" data-i18n="spec.note">注：以上为常规规格，另有 300 / 340 / 360mm 孔距与加长行程版本可订；OEM 起订量 200 套。</p>
+  </div>
+</section>
+
+<!-- ===== 工艺 ===== -->
+<section class="sec craft" id="craft">
+  <div class="wrap">
+    <div class="craft-grid">
+      <div class="craft-img reveal">
+        <img src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SrJebsscwoc8Fxx6wxmcNfVEnub" alt="CNC aluminium footpeg" />
+      </div>
+      <div class="reveal">
+        <div class="eyebrow"><span class="num">04</span>Craftsmanship</div>
+        <h2 class="sec-title" style="margin-bottom:18px" data-i18n-html="craft.title">看得见的<em>金属</em><br />看不见的试验</h2>
+        <p style="color:#9EA1A8;font-size:14.5px;font-weight:300;line-height:1.95" data-i18n="craft.desc">
+          配件受力的方式，决定它能不能陪你走完三年。我们只做两件事：用整块铝把结构做对，用台架把寿命测够。
+        </p>
+        <div class="layer">
+          <div class="row"><span class="no">01</span><div><h4 data-i18n="craft.r1h">整块 6061 / 7075 铝 CNC 精加工</h4><p data-i18n="craft.r1p">非铸件拼接，单件切削成型，公差控制在 ±0.02mm，受力点无焊缝薄弱区。</p></div></div>
+          <div class="row"><span class="no">02</span><div><h4 data-i18n="craft.r2h">48 小时中性盐雾，硬质阳极氧化</h4><p data-i18n="craft.r2p">膜厚 15–20μm，沿海与雨季环境下不泛白、不掉色，颜色一致性可批量化复现。</p></div></div>
+          <div class="row"><span class="no">03</span><div><h4 data-i18n="craft.r3h">10 万次台架疲劳测试</h4><p data-i18n="craft.r3p">减震器逐支出厂阻尼测试，弹簧预压后静置 24 小时再装配，杜绝初期塌陷。</p></div></div>
+        </div>
+        <div class="pills">
+          <div><div class="pk">±0.02<small>mm</small></div><div class="pv" data-i18n="pill.1">加工公差</div></div>
+          <div><div class="pk">10<small data-i18n="unit.times">万次</small></div><div class="pv" data-i18n="pill.2">疲劳测试</div></div>
+          <div><div class="pk">48<small>h</small></div><div class="pv" data-i18n="pill.3">盐雾测试</div></div>
+          <div><div class="pk">2<small data-i18n="unit.years">年</small></div><div class="pv" data-i18n="pill.4">结构质保</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 场景 ===== -->
+<section class="scene">
+  <img class="bg" src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/X8AobWHiroiJHBx1sofc8nXjneB" alt="city riding" />
+  <div class="wrap">
+    <div class="quote reveal">
+      <div class="eyebrow" style="margin-bottom:20px"><span class="num">05</span>On The Road</div>
+      <h2 data-i18n-html="scene.title">每天那 12 公里，<br />值得一套更稳的支撑。</h2>
+      <p data-i18n="scene.p">
+        减速带、井盖、砖石路面——城市骑行的疲惫大多来自震动传导。换掉老化的原厂减震与坐垫，
+        是性价比最高的一次升级：手腕不麻、腰不酸、刹车更早、车头更稳。
+      </p>
+      <a class="btn btn-primary" href="#contact" style="margin-top:34px" data-i18n="scene.btn">告诉我车型，帮你配</a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 关于 ===== -->
+<section class="sec" id="about">
+  <div class="wrap about-grid">
+    <div class="reveal">
+      <div class="eyebrow"><span class="num">06</span>About FENGHE</div>
+      <h2 class="sec-title" style="margin-bottom:28px" data-i18n-html="about.title">在台州，<br />把<em>配件</em>做成正经生意</h2>
+      <p data-i18n-html="about.p1">
+        <strong>锋合 FENGHE</strong> 成立于 2012 年，工厂位于浙江台州——国内两轮车配件最完整的产业带。
+        最初只做后减震单品，如今产品线覆盖减震、车把、座垫与外观结构件，为国内 3600 余家门店与维修站供货。
+      </p>
+      <p data-i18n-html="about.p2">
+        我们不做“看着像”的仿款。每一个新模具上线前，都会用三台以上实车做 500 公里路试验证，
+        安装孔位、线束走向、挡泥板间隙全部按原车数据校核，做到<strong>不切割、不焊接、不将就</strong>。
+      </p>
+      <p data-i18n-html="about.p3">
+        海外市场方面，产品已出口澳大利亚、新西兰、东南亚与欧洲共 26 个国家，
+        支持英文包装、当地认证资料与整柜出货。
+      </p>
+    </div>
+    <div class="reveal">
+      <div class="num-row">
+        <div><div class="k">2012<i>.</i></div><div class="v" data-i18n="num.1">品牌创立</div></div>
+        <div><div class="k">18,000<i>m²</i></div><div class="v" data-i18n="num.2">自有厂房面积</div></div>
+        <div><div class="k">260<i>+</i></div><div class="v" data-i18n="num.3">在售 SKU</div></div>
+        <div><div class="k">48<i>h</i></div><div class="v" data-i18n="num.4">现货发出时效</div></div>
+      </div>
+      <div class="about-box">
+        <div class="lb" data-i18n="about.fits">适配车型类型</div>
+        <div class="chips">
+          <span data-i18n="fit.1">电动踏板车</span>
+          <span data-i18n="fit.2">电动自行车</span>
+          <span data-i18n="fit.3">电动摩托车</span>
+          <span data-i18n="fit.4">电动三轮车</span>
+          <span data-i18n="fit.5">折叠 / 通勤款</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="sec" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="left">
+        <div class="eyebrow"><span class="num">07</span>FAQ</div>
+        <h2 class="sec-title" data-i18n-html="faq.title">买之前<em>常问的几件事</em></h2>
+      </div>
+    </div>
+    <div class="faq reveal">
+      <details open>
+        <summary data-i18n="faq.q1">不知道自己车该装哪款，怎么确认？</summary>
+        <p data-i18n="faq.a1">把车型、年份、前后减震孔距（中心到中心）和管径拍照发给客服，24 小时内给出匹配型号；若为异形车架，可提供加长孔距或转接座方案。</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q2">减震器能自己装吗？需要什么工具？</summary>
+        <p data-i18n="faq.a2">后减震为两颗螺栓固定，常规内六角与套筒即可完成，约 20 分钟；倒置前叉涉及转向轴承预紧，建议到店施工，我们提供图文安装说明与扭矩参数。</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q3">质保和售后怎么算？</summary>
+        <p data-i18n="faq.a3">结构件与减震筒体质保 2 年，密封件与皮碗 6 个月。非人为损坏的漏油、异响、镀层脱落可换新；拆解改装过的产品不在质保范围内。</p>
+      </details>
+      <details>
+        <summary data-i18n="faq.q4">门店批发与 OEM 有什么门槛？</summary>
+        <p data-i18n="faq.a4">门店首批 3000 元起批，享阶梯价与展架物料；OEM 定制起订量 200 套 / 型号，可做丝印、激光打标与独立包装，打样周期 12–15 天。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 联系 ===== -->
+<section class="sec contact" id="contact">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <div class="eyebrow"><span class="num">08</span>Contact</div>
+      <h2 class="sec-title" style="margin-bottom:16px" data-i18n-html="contact.title">留个车型，<br />我们把方案发给你</h2>
+      <p style="color:#9EA1A8;font-size:14px;font-weight:300;max-width:33em" data-i18n="contact.desc">
+        填写右侧表单或直接电话联系。工作时间内 2 小时响应，报价单含零售价、门店价与运费说明。
+      </p>
+      <div class="c-list">
+        <div class="item">
+          <span class="lb" data-i18n="c.tel">电话</span>
+          <span class="vl">400-800-0000<small data-i18n="c.tel2">周一至周六 09:00–18:00</small></span>
+        </div>
+        <div class="item">
+          <span class="lb" data-i18n="c.mail">邮箱</span>
+          <span class="vl">sales@fenghe-parts.com<small data-i18n="c.mail2">批发 / OEM / 海外询盘</small></span>
+        </div>
+        <div class="item">
+          <span class="lb" data-i18n="c.addr">工厂地址</span>
+          <span class="vl" data-i18n="c.addr2">浙江省台州市黄岩区西城工业区 8 号</span>
+        </div>
+      </div>
+    </div>
+    <div class="reveal">
+      <form id="quoteForm" novalidate>
+        <div class="form-row">
+          <div class="field"><label data-i18n="fm.name">称呼</label><input type="text" data-ph="ph.name" placeholder="如何称呼您" /></div>
+          <div class="field"><label data-i18n="fm.tel">手机 / 微信</label><input type="text" data-ph="ph.tel" placeholder="方便回拨的号码" /></div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label data-i18n="fm.type">需求类型</label>
+            <select id="selType">
+              <option data-i18n="opt.1">个人改装（零售）</option>
+              <option data-i18n="opt.2">门店批发</option>
+              <option data-i18n="opt.3">OEM / 定制</option>
+              <option data-i18n="opt.4">海外出口</option>
+            </select>
+          </div>
+          <div class="field">
+            <label data-i18n="fm.cat">意向品类</label>
+            <select id="selCat">
+              <option data-i18n="f.susp">减震器</option>
+              <option data-i18n="f.bar">车把</option>
+              <option data-i18n="f.seat">座垫</option>
+              <option data-i18n="f.part">改装件</option>
+            </select>
+          </div>
+        </div>
+        <div class="field"><label data-i18n="fm.model">车型与年份</label><input type="text" data-ph="ph.model" placeholder="例：电动踏板车 / 2023 款 / 前叉 Φ27" /></div>
+        <div class="field"><label data-i18n="fm.note">补充说明</label><textarea data-ph="ph.note" placeholder="孔距、数量、期望交期，或任何你不确定的地方"></textarea></div>
+        <button class="btn btn-primary" type="submit" style="width:100%;justify-content:center" data-i18n="fm.submit">提交需求</button>
+        <p class="form-note" data-i18n="fm.privacy">提交即表示同意我们仅将信息用于本次产品咨询联系。</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚 ===== -->
+<footer>
+  <div class="wrap">
+    <div class="f-top">
+      <div class="f-brand">
+        <a class="logo" href="#top">
+          <span class="mark">FENG<b>H</b>E</span>
+          <span class="cn">锋合</span>
+        </a>
+        <p data-i18n="f.brand">电动车改装与替换配件制造商。减震器、车把、座垫、脚踏与结构件，实车验证，原位安装。</p>
+      </div>
+      <div>
+        <h5 data-i18n="f.h1">产品</h5>
+        <ul>
+          <li><a href="#products" data-i18n="f.susp">减震器</a></li>
+          <li><a href="#products" data-i18n="f.bar">车把</a></li>
+          <li><a href="#products" data-i18n="f.seat">座垫</a></li>
+          <li><a href="#products" data-i18n="f.part">改装件</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-i18n="f.h2">支持</h5>
+        <ul>
+          <li><a href="#spec" data-i18n="nav.spec">技术参数</a></li>
+          <li><a href="#craft" data-i18n="nav.craft">制造工艺</a></li>
+          <li><a href="#contact" data-i18n="f.whole">批发政策</a></li>
+          <li><a href="#contact" data-i18n="f.warranty">售后与质保</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5 data-i18n="f.h3">联系</h5>
+        <ul>
+          <li>400-800-0000</li>
+          <li>sales@fenghe-parts.com</li>
+          <li data-i18n="f.addr">浙江 · 台州 黄岩</li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span data-i18n="f.copy">© 2026 锋合 FENGHE 电动车配件 · 本站为品牌展示站，产品图片与数据为示例</span>
+      <span data-i18n="f.icp">浙 ICP 备 00000000 号</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast">已收到，我们会尽快联系你</div>
+
+<script>
+/* ================= 图片 ================= */
+const IMG = {
+  fork :"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/WvVoblaKDobxeyxt63PcYYbinmb",
+  shock:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/CrxubyGcyo9MVuxZTMecAll2nFe",
+  bar  :"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Kn5fb39hfoXS3JxUPUWcozkOnFg",
+  seat :"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/TXtSbs66PoCJWqxRw8TcHEWPnlc",
+  pedal:"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/SrJebsscwoc8Fxx6wxmcNfVEnub",
+  kit  :"https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/NDyebAFR5oKHjKxNLi3cJ50cnVg"
+};
+
+/* ================= 产品数据（双语） ================= */
+const PRODUCTS = [
+  { cat:"susp", model:"FX-320", img:IMG.fork, hot:true,
+    zh:{ badge:"旗舰", name:"倒置前叉减震总成", unit:"/ 对",
+         specs:["Φ32mm 金色阳极外管 / 6061-T6 铝","有效行程 100mm，预载 + 回弹双向可调","含上下三星、轴向轴承，原位安装"] },
+    en:{ badge:"Flagship", name:"Inverted Front Fork Set", unit:"/ pair",
+         specs:["Φ32mm gold anodized outer tube, 6061-T6 billet","100mm travel, preload + rebound adjustable","Includes triple clamps & axial bearing, direct fit"] },
+    price:698 },
+  { cat:"susp", model:"RS-280", img:IMG.shock, hot:true,
+    zh:{ badge:"热销", name:"后双筒氮气减震", unit:"/ 对",
+         specs:["外置氮气瓶，油温更稳、衰减更慢","5 档弹簧预载，单人双人皆可调","孔距 320mm，另有 300 / 340mm"] },
+    en:{ badge:"Best seller", name:"Nitrogen Twin Rear Shock", unit:"/ pair",
+         specs:["External gas reservoir, stable damping under load","5-position spring preload, solo or pillion","320mm eye-to-eye; 300 / 340mm available"] },
+    price:468 },
+  { cat:"bar", model:"HB-22", img:IMG.bar,
+    zh:{ badge:"改装首选", name:"CNC 一体铝合金车把", unit:"/ 支",
+         specs:["7075-T6 整块铝切削，非焊接拼接","22.2 / 25.4mm 通用口径，多款把立可选","阳极氧化黑 / 橙 双色，防滑把套随附"] },
+    en:{ badge:"Upgrade pick", name:"CNC Billet Handlebar", unit:"/ pc",
+         specs:["Machined from one block of 7075-T6, no welds","22.2 / 25.4mm clamp options, multiple rises","Anodized black or orange, grips included"] },
+    price:238 },
+  { cat:"seat", model:"ST-900", img:IMG.seat,
+    zh:{ badge:"舒适", name:"双人加厚防水座垫", unit:"/ 个",
+         specs:["60mm 高回弹海绵，长途不塌陷","PU 防水皮革，橙线双缝工艺","防滑底壳，适配主流踏板车座桶"] },
+    en:{ badge:"Comfort", name:"Waterproof Two-Up Seat", unit:"/ pc",
+         specs:["60mm high-resilience foam, no sag on long rides","PU waterproof leather with orange double stitching","Anti-slip base, fits most scooter buckets"] },
+    price:328 },
+  { cat:"part", model:"PD-08", img:IMG.pedal,
+    zh:{ badge:"新品", name:"CNC 铝合金脚踏板", unit:"/ 对",
+         specs:["6061 铝合金，镂空减重至 320g","深齿防滑面，雨天鞋底更稳","原位孔位，免改车架"] },
+    en:{ badge:"New", name:"CNC Aluminium Footpeg", unit:"/ pair",
+         specs:["6061 aluminium, hollowed down to 320g","Deep anti-slip teeth for wet weather","Bolt-on to stock mounts, no frame mods"] },
+    price:168 },
+  { cat:"part", model:"MX-KIT", img:IMG.kit,
+    zh:{ badge:"套装价", name:"整车改装套件组合", unit:"/ 套起",
+         specs:["大灯 + 后视镜 + 碟刹盘 + 脚踏四件套","统一黑橙配色，视觉一致","按车型配齐，比单件省 15%"] },
+    en:{ badge:"Bundle", name:"Full Upgrade Kit", unit:"/ kit",
+         specs:["Headlight, mirrors, brake disc and footpegs","Matched black-orange finish","Save 15% compared with single items"] },
+    price:588 }
+];
+
+/* ================= 参数表数据 ================= */
+const SPEC = [
+  { model:"FX-320", zh:["倒置前叉减震","预载 + 回弹双向","¥698 / 对"], en:["Inverted front fork","Preload + rebound","¥698 / pair"], size:"Φ32mm", travel:"100mm" },
+  { model:"FX-260", zh:["正置前叉减震","预载 3 档","¥398 / 对"], en:["Upright front fork","3-step preload","¥398 / pair"], size:"Φ27mm", travel:"85mm" },
+  { model:"RS-280", zh:["后双筒氮气减震","5 档预载","¥468 / 对"], en:["Twin-tube gas rear","5-step preload","¥468 / pair"], size:"320mm", travel:"75mm" },
+  { model:"RS-120", zh:["后液压减震","3 档预载","¥168 / 对"], en:["Hydraulic rear","3-step preload","¥168 / pair"], size:"320mm", travel:"60mm" }
+];
+
+/* ================= 双语词典 ================= */
+const I18N = {
+  zh:{
+    "nav.products":"产品中心","nav.spec":"技术参数","nav.craft":"制造工艺","nav.about":"关于我们",
+    "nav.contact":"联系与批发","nav.cta":"获取报价",
+    "hero.tag":"电动车改装与替换配件 · 2012 年至今",
+    "hero.title":"换一套<em>筋骨</em><br />城市路况也算不了什么",
+    "hero.sub":"倒置前叉减震、氮气后减震、CNC 铝合金车把、加厚防水座垫——锋合为电动踏板车与电动自行车提供从减震到底座的全套改装方案，实车验证、原位安装、48 小时发货。",
+    "hero.btn1":"浏览产品系列","hero.btn2":"批发 / 代理咨询",
+    "unit.years":"年","unit.kpa":"万套 / 年","unit.countries":"国","unit.times":"万次",
+    "fact.1":"专注配件制造","fact.2":"自有产线产能","fact.3":"合作门店与维修站","fact.4":"出口国家与地区",
+    "cats.title":"四大品类，<em>覆盖整车改装</em>",
+    "cats.desc":"从支撑、操控、坐感到外观件，一套体系化配件解决整车升级，避免混搭带来的干涉与异响。",
+    "cat1.h":"减震器","cat1.p":"倒置前叉、氮气后减震、通用液压后减震，预载与阻尼可调。",
+    "cat2.h":"车把","cat2.p":"7075 铝合金一体成型，22.2 / 25.4mm 通用口径，多角度可选。",
+    "cat3.h":"座垫","cat3.p":"60mm 高回弹海绵，PU 防水皮革，单座与双人款全尺寸覆盖。",
+    "cat4.h":"改装件","cat4.p":"脚踏、大灯、后视镜、碟刹片，原位孔位免改车架。",
+    "prod.title":"主力型号，<em>现货直发</em>",
+    "prod.desc":"全部型号均提供参数表、安装说明与实车适配确认，支持门店批量采购与 OEM 定制。",
+    "f.all":"全部","f.susp":"减震器","f.bar":"车把","f.seat":"座垫","f.part":"改装件",
+    "prod.ask":"询价 / 适配 →",
+    "spec.title":"减震系列<em>技术参数</em>",
+    "spec.desc":"下单前请核对原车减震孔距与管径，不确定可提供车型年份由客服代为匹配。",
+    "th.model":"型号","th.type":"类型","th.size":"孔距 / 管径","th.travel":"有效行程","th.adj":"调节方式","th.price":"建议零售价",
+    "spec.note":"注：以上为常规规格，另有 300 / 340 / 360mm 孔距与加长行程版本可订；OEM 起订量 200 套。",
+    "craft.title":"看得见的<em>金属</em><br />看不见的试验",
+    "craft.desc":"配件受力的方式，决定它能不能陪你走完三年。我们只做两件事：用整块铝把结构做对，用台架把寿命测够。",
+    "craft.r1h":"整块 6061 / 7075 铝 CNC 精加工","craft.r1p":"非铸件拼接，单件切削成型，公差控制在 ±0.02mm，受力点无焊缝薄弱区。",
+    "craft.r2h":"48 小时中性盐雾，硬质阳极氧化","craft.r2p":"膜厚 15–20μm，沿海与雨季环境下不泛白、不掉色，颜色一致性可批量化复现。",
+    "craft.r3h":"10 万次台架疲劳测试","craft.r3p":"减震器逐支出厂阻尼测试，弹簧预压后静置 24 小时再装配，杜绝初期塌陷。",
+    "pill.1":"加工公差","pill.2":"疲劳测试","pill.3":"盐雾测试","pill.4":"结构质保",
+    "scene.title":"每天那 12 公里，<br />值得一套更稳的支撑。",
+    "scene.p":"减速带、井盖、砖石路面——城市骑行的疲惫大多来自震动传导。换掉老化的原厂减震与坐垫，是性价比最高的一次升级：手腕不麻、腰不酸、刹车更早、车头更稳。",
+    "scene.btn":"告诉我车型，帮你配",
+    "about.title":"在台州，<br />把<em>配件</em>做成正经生意",
+    "about.p1":"<strong>锋合 FENGHE</strong> 成立于 2012 年，工厂位于浙江台州——国内两轮车配件最完整的产业带。最初只做后减震单品，如今产品线覆盖减震、车把、座垫与外观结构件，为国内 3600 余家门店与维修站供货。",
+    "about.p2":"我们不做“看着像”的仿款。每一个新模具上线前，都会用三台以上实车做 500 公里路试验证，安装孔位、线束走向、挡泥板间隙全部按原车数据校核，做到<strong>不切割、不焊接、不将就</strong>。",
+    "about.p3":"海外市场方面，产品已出口澳大利亚、新西兰、东南亚与欧洲共 26 个国家，支持英文包装、当地认证资料与整柜出货。",
+    "num.1":"品牌创立","num.2":"自有厂房面积","num.3":"在售 SKU","num.4":"现货发出时效",
+    "about.fits":"适配车型类型",
+    "fit.1":"电动踏板车","fit.2":"电动自行车","fit.3":"电动摩托车","fit.4":"电动三轮车","fit.5":"折叠 / 通勤款",
+    "faq.title":"买之前<em>常问的几件事</em>",
+    "faq.q1":"不知道自己车该装哪款，怎么确认？","faq.a1":"把车型、年份、前后减震孔距（中心到中心）和管径拍照发给客服，24 小时内给出匹配型号；若为异形车架，可提供加长孔距或转接座方案。",
+    "faq.q2":"减震器能自己装吗？需要什么工具？","faq.a2":"后减震为两颗螺栓固定，常规内六角与套筒即可完成，约 20 分钟；倒置前叉涉及转向轴承预紧，建议到店施工，我们提供图文安装说明与扭矩参数。",
+    "faq.q3":"质保和售后怎么算？","faq.a3":"结构件与减震筒体质保 2 年，密封件与皮碗 6 个月。非人为损坏的漏油、异响、镀层脱落可换新；拆解改装过的产品不在质保范围内。",
+    "faq.q4":"门店批发与 OEM 有什么门槛？","faq.a4":"门店首批 3000 元起批，享阶梯价与展架物料；OEM 定制起订量 200 套 / 型号，可做丝印、激光打标与独立包装，打样周期 12–15 天。",
+    "contact.title":"留个车型，<br />我们把方案发给你",
+    "contact.desc":"填写右侧表单或直接电话联系。工作时间内 2 小时响应，报价单含零售价、门店价与运费说明。",
+    "c.tel":"电话","c.tel2":"周一至周六 09:00–18:00","c.mail":"邮箱","c.mail2":"批发 / OEM / 海外询盘",
+    "c.addr":"工厂地址","c.addr2":"浙江省台州市黄岩区西城工业区 8 号",
+    "fm.name":"称呼","fm.tel":"手机 / 微信","fm.type":"需求类型","fm.cat":"意向品类","fm.model":"车型与年份","fm.note":"补充说明","fm.submit":"提交需求",
+    "fm.privacy":"提交即表示同意我们仅将信息用于本次产品咨询联系。",
+    "ph.name":"如何称呼您","ph.tel":"方便回拨的号码","ph.model":"例：电动踏板车 / 2023 款 / 前叉 Φ27","ph.note":"孔距、数量、期望交期，或任何你不确定的地方",
+    "opt.1":"个人改装（零售）","opt.2":"门店批发","opt.3":"OEM / 定制","opt.4":"海外出口",
+    "f.brand":"电动车改装与替换配件制造商。减震器、车把、座垫、脚踏与结构件，实车验证，原位安装。",
+    "f.h1":"产品","f.h2":"支持","f.h3":"联系","f.whole":"批发政策","f.warranty":"售后与质保",
+    "f.addr":"浙江 · 台州 黄岩",
+    "f.copy":"© 2026 锋合 FENGHE 电动车配件 · 本站为品牌展示站，产品图片与数据为示例",
+    "f.icp":"浙 ICP 备 00000000 号",
+    "toast":"已收到，我们会尽快联系你"
+  },
+  en:{
+    "nav.products":"Products","nav.spec":"Specs","nav.craft":"Craftsmanship","nav.about":"About",
+    "nav.contact":"Contact & Wholesale","nav.cta":"Get a Quote",
+    "hero.tag":"E-SCOOTER PARTS & UPGRADES · SINCE 2012",
+    "hero.title":"A stiffer <em>backbone</em><br />for the city you ride",
+    "hero.sub":"Inverted forks, nitrogen rear shocks, CNC handlebars and waterproof seats — FENGHE builds complete upgrade kits for electric scooters and e-bikes. Road-tested, bolt-on fit, shipped in 48 hours.",
+    "hero.btn1":"Browse the Range","hero.btn2":"Wholesale Enquiry",
+    "unit.years":"yrs","unit.kpa":"k sets / yr","unit.countries":"countries","unit.times":"k cycles",
+    "fact.1":"Years in parts manufacturing","fact.2":"Annual in-house capacity","fact.3":"Partner shops & repair stations","fact.4":"Export markets",
+    "cats.title":"Four Categories, <em>One Complete Build</em>",
+    "cats.desc":"Support, control, comfort and styling — a systemised parts line that upgrades the whole scooter and avoids clearance and rattle issues from mixed parts.",
+    "cat1.h":"Shock Absorbers","cat1.p":"Inverted forks, gas-charged rear shocks and universal hydraulic rears with adjustable preload.",
+    "cat2.h":"Handlebars","cat2.p":"7075 aluminium, one-piece form. 22.2 / 25.4mm clamps, multiple rises and sweeps.",
+    "cat3.h":"Seats","cat3.p":"60mm high-resilience foam, PU waterproof leather, solo and two-up sizes.",
+    "cat4.h":"Accessories","cat4.p":"Footpegs, headlights, mirrors and brake discs — stock mounting points, no frame mods.",
+    "prod.title":"Proven Models, <em>in Stock</em>",
+    "prod.desc":"Every model ships with a spec sheet and fitting guide. Dealer volume pricing and OEM customisation available.",
+    "f.all":"All","f.susp":"Suspension","f.bar":"Handlebar","f.seat":"Seat","f.part":"Parts",
+    "prod.ask":"Quote / Fit →",
+    "spec.title":"Suspension <em>Specifications</em>",
+    "spec.desc":"Check your original eye-to-eye length and tube diameter before ordering. Send us the model and year and we will match it for you.",
+    "th.model":"Model","th.type":"Type","th.size":"Eye-to-eye / Tube","th.travel":"Travel","th.adj":"Adjustment","th.price":"Retail Price",
+    "spec.note":"Note: 300 / 340 / 360mm lengths and long-travel versions available to order. OEM MOQ 200 sets.",
+    "craft.title":"Metal You Can See.<br /><em>Testing You Cannot.</em>",
+    "craft.desc":"How a part takes load decides whether it lasts three years. We do two things only: machine the structure from solid billet, and prove the life on the test rig.",
+    "craft.r1h":"CNC machined from 6061 / 7075 billet","craft.r1p":"No castings, no welded joints — single-piece cutting held to ±0.02mm, so no weak seam sits on a load point.",
+    "craft.r2h":"48h neutral salt spray, hard anodizing","craft.r2p":"15–20μm film thickness. No whitening or fading in coastal and rainy conditions, with batch-consistent colour.",
+    "craft.r3h":"100,000-cycle rig fatigue test","craft.r3p":"Every shock is dyno-checked before dispatch; springs are pre-compressed and rested 24 hours before assembly.",
+    "pill.1":"Machining tolerance","pill.2":"Fatigue test","pill.3":"Salt spray","pill.4":"Structural warranty",
+    "scene.title":"Those 12 km a day<br />deserve a stiffer ride.",
+    "scene.p":"Speed bumps, manhole covers, brick paving — most city riding fatigue comes from vibration transfer. Replacing worn stock shocks and seat foam is the highest-value upgrade you can make: less numb wrists, less back ache, earlier braking, a steadier front end.",
+    "scene.btn":"Tell us your model",
+    "about.title":"In Taizhou,<br />we build <em>parts</em> properly",
+    "about.p1":"<strong>FENGHE</strong> was founded in 2012 in Taizhou, Zhejiang — China's most complete two-wheeler parts cluster. We started with a single rear shock model; today the range covers suspension, handlebars, seats and structural trim, supplying 3,600+ shops and repair stations.",
+    "about.p2":"We do not copy by appearance. Before any new mould goes live, at least three real vehicles run a 500 km road test, with mounting points, cable routing and fender clearance checked against OEM data — <strong>no cutting, no welding, no compromise</strong>.",
+    "about.p3":"Overseas, our parts ship to 26 countries including Australia, New Zealand, Southeast Asia and Europe, with English packaging, local certification documents and full-container loading.",
+    "num.1":"Founded","num.2":"Factory area","num.3":"Active SKUs","num.4":"Dispatch lead time",
+    "about.fits":"Compatible vehicle types",
+    "fit.1":"Electric scooters","fit.2":"E-bikes","fit.3":"Electric motorcycles","fit.4":"Electric trikes","fit.5":"Folding / commuter",
+    "faq.title":"Questions <em>before you buy</em>",
+    "faq.q1":"How do I know which model fits my scooter?","faq.a1":"Send a photo of the model plate, the year, and the eye-to-eye length and tube diameter of your front and rear shocks. We reply with a matched model within 24 hours, and can supply extended-length or adapter solutions for unusual frames.",
+    "faq.q2":"Can I install the shocks myself?","faq.a2":"Rear shocks are two bolts each — a standard hex key and socket, about 20 minutes. Inverted forks involve steering bearing preload, so we recommend a workshop; we provide an illustrated guide with torque values.",
+    "faq.q3":"What about warranty?","faq.a3":"Two years on structural parts and shock bodies, six months on seals and wipers. Non-abuse oil leaks, noise or coating failure are replaced. Dismantled or modified units are excluded.",
+    "faq.q4":"What are the wholesale and OEM terms?","faq.a4":"Dealers start from ¥3,000 for the first order with tiered pricing and display materials. OEM MOQ is 200 sets per model, with silkscreen, laser marking and custom packaging; sampling takes 12–15 days.",
+    "contact.title":"Send us your model,<br />we will send the plan",
+    "contact.desc":"Use the form or call us directly. We reply within 2 working hours; quotations include retail price, dealer price and freight terms.",
+    "c.tel":"Phone","c.tel2":"Mon–Sat 09:00–18:00 (CST)","c.mail":"Email","c.mail2":"Wholesale / OEM / Export",
+    "c.addr":"Factory","c.addr2":"No.8 Xicheng Industrial Zone, Huangyan, Taizhou, Zhejiang, China",
+    "fm.name":"Name","fm.tel":"Phone / WeChat","fm.type":"Enquiry type","fm.cat":"Category","fm.model":"Vehicle & year","fm.note":"Notes","fm.submit":"Send Enquiry",
+    "fm.privacy":"By submitting you agree we use this information only to answer your enquiry.",
+    "ph.name":"How should we address you","ph.tel":"A number we can reach you on","ph.model":"e.g. e-scooter / 2023 / Φ27 fork","ph.note":"Eye-to-eye length, quantity, lead time, or anything unclear",
+    "opt.1":"Personal upgrade (retail)","opt.2":"Dealer wholesale","opt.3":"OEM / custom","opt.4":"Export",
+    "f.brand":"Manufacturer of e-scooter upgrade and replacement parts: shocks, handlebars, seats, footpegs and structural trim. Road-tested, bolt-on fit.",
+    "f.h1":"Products","f.h2":"Support","f.h3":"Contact","f.whole":"Wholesale terms","f.warranty":"Warranty & service",
+    "f.addr":"Taizhou, Zhejiang, China",
+    "f.copy":"© 2026 FENGHE E-Scooter Parts · Showcase site; images and figures are for demonstration",
+    "f.icp":"Zhejiang ICP No. 00000000",
+    "toast":"Received — we will get back to you shortly"
+  }
+};
+
+/* ================= 状态 ================= */
+let LANG = 'zh';
+let FILTER = 'all';
+
+/* ================= 渲染 ================= */
+const grid = document.getElementById('grid');
+
+function renderProducts(){
+  const t = I18N[LANG];
+  grid.innerHTML = PRODUCTS.filter(p => FILTER === 'all' || p.cat === FILTER).map(p => {
+    const d = p[LANG];
+    return `
+    <article class="prod reveal">
+      <div class="p-img">
+        <img src="${p.img}" alt="${d.name}" loading="lazy" />
+        <span class="p-badge${p.hot ? ' hot' : ''}">${d.badge}</span>
+      </div>
+      <div class="p-body">
+        <span class="p-model">${p.model}</span>
+        <h3>${d.name}</h3>
+        <ul>${d.specs.map(s => `<li><span>${s}</span></li>`).join('')}</ul>
+        <div class="p-bottom">
+          <span class="price">¥${p.price}<small>${d.unit}</small></span>
+          <a class="ask" href="#contact">${t["prod.ask"]}</a>
+        </div>
+      </div>
+    </article>`;
+  }).join('');
+  observeReveal();
+}
+
+function renderSpec(){
+  const body = document.getElementById('specBody');
+  body.innerHTML = SPEC.map(r => {
+    const d = r[LANG];
+    return `<tr>
+      <td><b>${r.model}</b></td>
+      <td>${d[0]}</td>
+      <td class="mono">${r.size}</td>
+      <td class="mono">${r.travel}</td>
+      <td>${d[1]}</td>
+      <td class="mono">${d[2]}</td>
+    </tr>`;
+  }).join('');
+}
+
+/* ================= 语言切换 ================= */
+function applyLang(lang){
+  LANG = lang;
+  const t = I18N[lang];
+  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  document.title = lang === 'zh'
+    ? '锋合 FENGHE｜电动车改装配件 · 减震器 / 车把 / 座椅'
+    : 'FENGHE | E-Scooter Parts · Suspension / Handlebar / Seat';
+
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const k = el.dataset.i18n;
+    if (t[k] !== undefined) el.innerHTML = t[k];
+  });
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    const k = el.dataset.i18nHtml;
+    if (t[k] !== undefined) el.innerHTML = t[k];
+  });
+  document.querySelectorAll('[data-ph]').forEach(el => {
+    const k = el.dataset.ph;
+    if (t[k] !== undefined) el.placeholder = t[k];
+  });
+  document.getElementById('brandCn').textContent = lang === 'zh' ? '锋合' : '锋合 · CN';
+  document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === lang));
+
+  renderProducts();
+  renderSpec();
+  nav.classList.remove('open');
+}
+
+/* ================= 滚动显现 ================= */
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if (en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+  });
+}, {threshold:.12, rootMargin:"0px 0px -40px 0px"});
+function observeReveal(){
+  document.querySelectorAll('.reveal:not(.in)').forEach(el => io.observe(el));
+}
+
+/* ================= 交互 ================= */
+const nav = document.getElementById('nav');
+document.getElementById('burger').addEventListener('click', () => nav.classList.toggle('open'));
+document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => nav.classList.remove('open')));
+
+document.querySelectorAll('.lang button').forEach(b => {
+  b.addEventListener('click', () => applyLang(b.dataset.lang));
+});
+
+document.getElementById('filters').addEventListener('click', e => {
+  const btn = e.target.closest('button');
+  if (!btn) return;
+  FILTER = btn.dataset.f;
+  document.querySelectorAll('#filters button').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderProducts();
+});
+
+const toast = document.getElementById('toast');
+document.getElementById('quoteForm').addEventListener('submit', e => {
+  e.preventDefault();
+  toast.textContent = I18N[LANG]["toast"];
+  toast.classList.add('show');
+  setTimeout(() => toast.classList.remove('show'), 2600);
+  e.target.reset();
+});
+
+/* ================= 初始化 ================= */
+applyLang('zh');
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
